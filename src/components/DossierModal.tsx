@@ -20,7 +20,7 @@ export function DossierModal() {
     const lines: string[] = [
       CV_DOSSIER.fullName.toUpperCase(),
       CV_DOSSIER.roleTitle,
-      `${CV_DOSSIER.contact.email} | ${CV_DOSSIER.contact.phone} | ${CV_DOSSIER.contact.location} | ${CV_DOSSIER.contact.githubLabel}`,
+      `${CV_DOSSIER.contact.email} | ${CV_DOSSIER.contact.phone} | ${CV_DOSSIER.contact.location} | ${CV_DOSSIER.contact.githubLabel} | ${CV_DOSSIER.contact.portfolioLabel}`,
       "",
       "PROFESSIONAL PROFILE",
       CV_DOSSIER.professionalProfile,

@@ -151,6 +151,8 @@ export const CV_DOSSIER = {
     location: "Kenya",
     githubLabel: "GitHub: github.com/Solokim06",
     githubUrl: "https://github.com/Solokim06",
+    portfolioUrl: "https://github.com/Solokim06/Solomon-portfolio",
+    portfolioLabel: "Portfolio: github.com/Solokim06/Solomon-portfolio",
   avatarUrl: "/profile.jpg",
   },
   professionalProfile:
