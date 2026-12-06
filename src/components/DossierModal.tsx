@@ -162,6 +162,17 @@ export function DossierModal() {
                 <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
                   {CV_DOSSIER.professionalProfile}
                 </p>
+                <p className="text-xs text-slate-300">
+                  <span className="font-semibold text-white">Portfolio Repository: </span>
+                  <a
+                    href={CV_DOSSIER.contact.portfolioUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-sky-300 underline underline-offset-2"
+                  >
+                    {CV_DOSSIER.contact.portfolioLabel}
+                  </a>
+                </p>
               </div>
 
               {/* Key Skills */}
